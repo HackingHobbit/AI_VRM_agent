@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local AI Assistant</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!--
+      Live2D Cubism Core SDK. Pollutes window.Live2DCubismCore; required by
+      pixi-live2d-display before any model loads. Loaded from Live2D's CDN —
+      for fully offline use, download the file and drop it at
+      `/cubismcore/live2dcubismcore.min.js` under app/public/.
+    -->
+    <script src="https://cubism.live2d.com/sdk-web/cubismcore/live2dcubismcore.min.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

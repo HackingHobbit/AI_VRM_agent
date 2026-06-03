@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node
+app/node_modules/
+app/dist/
+.npm/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+src-tauri/Cargo.lock
+
+# macOS dev .app wrapper (created by scripts/devloop.sh, lives inside target/)
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Local config + model weights
+.config/
+models/*
+!models/.gitkeep
+
+# Logs
+*.log
